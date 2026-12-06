@@ -1,5 +1,9 @@
 [
   {
+    "type": "kernel",
+    "version": "6.6"
+  },
+  {
     "repository": "android_device_mediatek_sepolicy_vndr",
     "target_path": "device/mediatek/sepolicy_vndr"
   },
@@ -12,7 +16,15 @@
     "target_path": "hardware/xiaomi"
   },
   {
-    "repository": "android_device_xiaomi_gale-kernels",
-    "target_path": "device/xiaomi/gale-kernels"
+    "repository": "android_kernel_xiaomi_gale-modules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/xiaomi/modules"
+  },
+  {
+    "repository": "android_kernel_xiaomi_gale-mediatek_modules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/xiaomi/modules-mediatek"
+  },
+  {
+    "repository": "android_kernel_build_bazel_mgk_rules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/mediatek/bazel_mgk_rules"
   }
 ]
